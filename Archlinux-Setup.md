@@ -7,7 +7,7 @@ Archlinux Setup
 
 * Verify the signature and hash:
 
-```
+```bash
 $ gpg --keyserver-options auto-key-retrieve --verify archlinux-<xxx>.sig
 $ md5sum archlinux.iso
 $ sha1sum archlinux.iso
@@ -15,7 +15,7 @@ $ sha1sum archlinux.iso
 
 * Install iso on the SD card:
 
-```
+```bash
 $ dd bs=4M if=/path/to/archlinux.iso of=/dev/mmcblkX && sync
 ```
 
@@ -25,7 +25,7 @@ $ dd bs=4M if=/path/to/archlinux.iso of=/dev/mmcblkX && sync
 
 * Change keyboard language:
 
-```
+```bash
 loadkeys fr
 ```
 
@@ -166,7 +166,7 @@ SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="08:11:96:5a:2f:60", NAME="wlo0"
 ### Suspend and lock screen
 
 * write the following line into `/etc/systemd/system/i3lock@.service`:
-```
+```bash
 [Unit]
 Description=i3lock
 After=sleep.target
@@ -183,7 +183,7 @@ WantedBy=sleep.target
 
 * Enable the service:
 
-```
+```bash
 $ systemctl enable i3lock@.service
 $ cd /etc/systemd/system/sleep.target.wants
 $ mv i3lock@.service i3lock@ventto.service 
