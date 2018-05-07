@@ -184,9 +184,7 @@ WantedBy=sleep.target
 * Enable the service:
 
 ```bash
-$ systemctl enable i3lock@.service
-$ cd /etc/systemd/system/sleep.target.wants
-$ mv i3lock@.service i3lock@ventto.service 
+$ systemctl enable i3lock@ventto.service
 ```
 
 * Reboot the machine.
