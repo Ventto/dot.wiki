@@ -169,13 +169,13 @@ SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="08:11:96:5a:2f:60", NAME="wlo0"
 ```
 [Unit]
 Description=i3lock
-Before=sleep.target
+After=sleep.target
 
 [Service]
 User=%I
-Type=forking
+Type=simple
 Environment=DISPLAY=:0
-ExecStart=/usr/bin/i3lock -c 000000
+ExecStart=/usr/bin/i3lock -e -f -n -c 000000 -i /home/%I/images/wallpapers/matin.png
 
 [Install]
 WantedBy=sleep.target
