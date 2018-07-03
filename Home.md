@@ -16,7 +16,20 @@ $ mkdir -p "${HOME}/.config/dot"
 $ git init --bare "${HOME}/.config/dot"
 $ alias dot='/usr/bin/git --git-dir="${HOME}/.config/dot" --work-tree="${HOME}"'
 $ dot remote add origin https://github.com/Ventto/dot.git
+```
+
+* Dump files from remote to local
+
+```bash
 $ dot pull --rebase origin master
+```
+
+* If there is any overwritting issue:
+
+```bash
+git fetch --all
+git reset --hard origin/master
+git pull origin master
 ```
 
 * Include aliases to git local configuration:
