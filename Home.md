@@ -27,9 +27,9 @@ $ dot pull --rebase origin master
 * If there is any overwritting issue:
 
 ```bash
-git fetch --all
-git reset --hard origin/master
-git pull origin master
+$ dot fetch --all
+$ dot reset --hard origin/master
+$ dot pull origin master
 ```
 
 * Include aliases to git local configuration:
