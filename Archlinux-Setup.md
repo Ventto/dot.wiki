@@ -230,13 +230,10 @@ $ echo "[include]\n\tpath = aliases ;\n" >> ~/.config/dot/config
 $ echo "[status]\n\tshowUntrackedFiles = no\n" >> ~/.config/dot/config
 ```
 
-* Install *Vundle.vim*:
+* Install Vim's Plugins:
 
 ```bash
-$ git clone https://github.com/VundleVim/Vundle.vim.git \
-                       ~/.config/nvim/bundle/Vundle.vim
-$ vim +PluginInstall +qall  (or)
-$ vimup                     (alias)
+$ vim +PlugInstall +qall
 ```
 
 * Restore backup files from external storage source
