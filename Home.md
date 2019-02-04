@@ -35,8 +35,7 @@ $ dot pull origin master
 * Include aliases to git local configuration:
 
 ```bash
-$ echo "[include]\n\tpath = aliases ;\n" >> "${HOME}/.config/dot/config"
-$ echo "[status]\n\tshowUntrackedFiles = no\n" >> "${HOME}/.config/dot/config"
+$ echo "[include]\n\tpath = aliases\n" >> "${HOME}/.config/dot/config"
 ```
 
 ## Todo
